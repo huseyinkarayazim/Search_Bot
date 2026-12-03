@@ -4,7 +4,7 @@ Created on Thu Apr  6 21:19:59 2023
 
 @author: hkarayazim
 """
-'''google api key  :  AIzaSyA_NpKkRxxC4vshEmYsB7uEFjMu7JTaGEQ   
+'''google api key  : "apikey"  
 
 Bir API anahtarınız olduktan sonra, uygulamanız tüm sorgu URL'lerine key=yourAPIKey sorgu parametresini ekleyebilir. API anahtarı, URL'lere yerleştirmek için güvenlidir. Herhangi bir kodlamaya gerek yoktur.
 '''
